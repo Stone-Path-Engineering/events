@@ -3,7 +3,7 @@
 layout: post
 title: Firmware Fellowship - December 2026
 date: 2026-01-14 00:30:00 -0600
-categories: [event, firmware_fellowship, past]
+categories: [event, firmware_fellowship, next]
 excerpt_separator: <!--more-->
 permalink: /ff-december-2026
 
