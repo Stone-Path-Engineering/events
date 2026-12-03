@@ -21,6 +21,8 @@ title: Home
 
 <br />
 {% endfor %} 
+{% else %}
+Check back soon or sign up for the newsletter below! 
 {% endif %}
 <br />
 <br />
