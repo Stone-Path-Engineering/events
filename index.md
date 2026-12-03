@@ -9,6 +9,7 @@ title: Home
 
 <a name="{{ next | slugize }}"></a>
 {% assign upcoming_events = site.categories["next"] | sort: 'date' %}
+{% if upcoming_events.count > 0 %}
 {% for post in upcoming_events  %}
   <article class="archive-item">
     <h4><a href="{{ site.baseurl }}{{ post.url }}">{{post.title}}</a></h4>
@@ -19,8 +20,8 @@ title: Home
   <a href="{{ site.baseurl }}{{ post.url }}">Learn more and register...</a>
 
 <br />
-{% endfor %}
-
+{% endfor %} 
+{% endif %}
 <br />
 <br />
 
